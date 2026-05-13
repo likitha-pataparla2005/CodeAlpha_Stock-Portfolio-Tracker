@@ -1,0 +1,5 @@
+STOCK PORTFOLIO REPORT
+----------------------------------------
+GOOGLE | Quantity: 2 | Investment: $300
+----------------------------------------
+Total Investment Value: $300
